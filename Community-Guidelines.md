@@ -1,5 +1,3 @@
-# Community Guidelines
-
 `1.0` - Don't be a jerk
 
 `2.0` - No NSFW images/videos, violations will result in an immediate server-ban

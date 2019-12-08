@@ -1,3 +1,1 @@
-# Our Approach
-
 The Expanse Discord was created by fans for fans and we like to keep that in mind when situations require us to administer official moderating actions on the server. As such... please be clear, concise, consistent, respectful, firm, and fair when exercising your role as a moderator. Your actions reflect on the administration team as a whole and we expect our members to act in the spirit of “proportional response” at all times. Members of the administrative crew should be prepared to discuss recent moderator actions and justifications based on the SOP at the next administrative meeting, if necessary.
