@@ -1,1 +1,1 @@
-##### [Moderator SOP](https://github.com/The-Expanse-Discord/governance/wiki)
+##### [Our Community](https://github.com/The-Expanse-Discord/governance/wiki)
